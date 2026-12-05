@@ -11,8 +11,8 @@ return new class extends Migration
         Schema::create('roles', function (Blueprint $table) {
             $table->id();
             $table->string('role_name')->unique();
-            $table->string('permissions')->nullable(); // store as comma separated or JSON
-            $table->json('access')->nullable(); // array of strings
+            $table->string('permissions')->nullable();
+            $table->json('access')->nullable();
             $table->boolean('status')->default(true);
             $table->timestamps();
         });
