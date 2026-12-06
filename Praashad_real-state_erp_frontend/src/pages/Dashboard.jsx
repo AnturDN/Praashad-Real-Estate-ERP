@@ -21,7 +21,6 @@ const Dashboard = () => {
       const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
       setDateInfo(now.toLocaleDateString('en-US', options));
 
-      // Determine if it's daytime (6 AM to 6 PM)
       setIsDaytime(hours >= 6 && hours < 18);
     };
     
@@ -91,18 +90,14 @@ const Dashboard = () => {
     }
   ];
 
-  // Weather icons based on time of day
   const weatherIcon = isDaytime ? '/assets/latest-icons/day.png' : '/assets/latest-icons/night.png';
   const weatherCondition = isDaytime ? 'Sunny' : 'Clear';
   const temperature = isDaytime ? '78°F' : '65°F';
 
   return (
     <div className={`min-h-screen p-4 transition-colors duration-1000 `}>
-      {/* Main Content */}
       <div className="max-w-7xl mx-auto">
-        {/* Welcome Section with Glass Effect */}
         <div className={`bg-gradient-to-r ${isDaytime ? 'from-blue-600/90 to-indigo-700/90' : 'from-blue-800/90 to-indigo-900/90'} rounded-3xl shadow-2xl p-6 mb-8 relative overflow-hidden text-white backdrop-blur-md border `}>
-
 
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-4 md:mb-0">
