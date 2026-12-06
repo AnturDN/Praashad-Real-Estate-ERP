@@ -42,7 +42,7 @@ const Employees = () => {
 
   const handleCreate = async (e) => {
     e.preventDefault();
-    setErrors({}); // Clear previous errors
+    setErrors({});
     try {
       const payload = {
         name: formData.name,
