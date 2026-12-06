@@ -18,7 +18,6 @@ const Dashboard = () => {
 
       setCurrentTime(`${formattedHours}:${minutes}:${seconds} ${ampm}`);
 
-      // Set date information
       const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
       setDateInfo(now.toLocaleDateString('en-US', options));
 
