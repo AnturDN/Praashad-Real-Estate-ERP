@@ -126,7 +126,6 @@ const Dashboard = () => {
           </div>
         </div>
 
-        {/* Menu Options with Glass Effect */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
           {menuOptions.map((option, index) => (
             option.modal ? (
@@ -168,7 +167,6 @@ const Dashboard = () => {
         </div>
       </div>
 
-      {/* Modal with Glass Effect */}
       {showModal && (
         <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-50 p-4 backdrop-blur-md">
           <div className="bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-6 max-w-md w-full mx-4 transform transition-all duration-300 scale-95 animate-in fade-in-90 border border-white/30">
