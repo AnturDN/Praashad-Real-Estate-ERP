@@ -8,7 +8,6 @@ const Dashboard = () => {
   const [isDaytime, setIsDaytime] = useState(true);
 
   useEffect(() => {
-    // Update clock in real-time with seconds
     const updateClock = () => {
       const now = new Date();
       const hours = now.getHours();
