@@ -1,4 +1,4 @@
-// pages/RealEstate.jsx
+
 const RealEstate = () => {
   return (
     <div>
