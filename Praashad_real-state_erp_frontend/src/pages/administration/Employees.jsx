@@ -122,7 +122,7 @@ const Employees = () => {
       performance: employee.performance,
       status: employee.status,
       user_id: employee.user_id,
-      added_by: employee.added_by_id, // Use added_by_id from employee data
+      added_by: employee.added_by_id,
     });
     setIsFormOpen(true);
     setErrors({});
@@ -131,7 +131,7 @@ const Employees = () => {
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
-    setErrors(prev => ({ ...prev, [name]: undefined })); // Clear error for the field being edited
+    setErrors(prev => ({ ...prev, [name]: undefined }));
   };
 
   const resetForm = () => {
@@ -315,6 +315,7 @@ const Employees = () => {
                     </select>
                     {errors.user_id && <p className="text-red-500 text-xs mt-1">{errors.user_id[0]}</p>}
                   </div>
+                  
                   <div className="flex justify-end gap-4 mt-6">
                     <motion.button
                       type="button"
