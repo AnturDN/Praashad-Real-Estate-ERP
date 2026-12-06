@@ -20,7 +20,7 @@ const Employees = () => {
     performance: '',
     status: true,
     user_id: '',
-    added_by: '', // Changed to match backend expectation
+    added_by: '',
   });
 
   useEffect(() => {
