@@ -32,6 +32,7 @@ class Customer extends Model
     {
         return $this->belongsTo(Lead::class);
     }
+    
     public function sales() { return $this->hasMany(Sale::class); }
 public function units()
     {
