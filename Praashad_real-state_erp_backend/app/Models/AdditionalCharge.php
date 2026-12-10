@@ -24,7 +24,6 @@ class AdditionalCharge extends Model
         'monthly_paid_on' => 'date',
     ];
 
-    // 🔗 Relations
     public function sale()
     {
         return $this->belongsTo(Sale::class);
