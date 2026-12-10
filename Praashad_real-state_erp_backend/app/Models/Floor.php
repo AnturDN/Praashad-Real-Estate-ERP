@@ -22,7 +22,6 @@ class Floor extends Model
         'status' => 'boolean',
     ];
 
-    // 🔗 Relations
     public function project()
     {
         return $this->belongsTo(Project::class);
@@ -32,6 +31,7 @@ class Floor extends Model
     {
         return $this->belongsTo(User::class);
     }
+    
     public function units()
 {
     return $this->hasMany(Unit::class);
