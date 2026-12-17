@@ -20,7 +20,6 @@ class Installment extends Model
         'due_date' => 'date',
     ];
 
-    // 🔗 Relations
     public function sale()
     {
         return $this->belongsTo(Sale::class);
