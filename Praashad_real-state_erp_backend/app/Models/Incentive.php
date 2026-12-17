@@ -18,7 +18,6 @@ class Incentive extends Model
         'status' => 'boolean',
     ];
 
-    // 🔗 Relations
     public function project()
     {
         return $this->belongsTo(Project::class);
