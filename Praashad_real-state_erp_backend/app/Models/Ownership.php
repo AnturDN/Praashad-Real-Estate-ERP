@@ -31,10 +31,12 @@ class Ownership extends Model
     {
         return $this->belongsTo(User::class);
     }
+    
     public function projects()
 {
     return $this->hasMany(Project::class);
 }
+    
 public function units()
     {
         return $this->hasMany(Unit::class);
