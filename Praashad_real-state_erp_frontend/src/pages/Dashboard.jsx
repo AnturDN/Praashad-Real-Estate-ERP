@@ -93,7 +93,6 @@ const Dashboard = () => {
   const weatherIcon = isDaytime ? '/assets/latest-icons/day.png' : '/assets/latest-icons/night.png';
   const weatherCondition = isDaytime ? 'Sunny' : 'Clear';
   const temperature = isDaytime ? '78°F' : '65°F';
-
   return (
     <div className={`min-h-screen p-4 transition-colors duration-1000 `}>
       <div className="max-w-7xl mx-auto">
