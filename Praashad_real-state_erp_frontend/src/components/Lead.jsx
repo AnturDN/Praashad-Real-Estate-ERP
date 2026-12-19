@@ -32,6 +32,7 @@ const Lead = () => {
     documents: [],
     status: true,
   });
+  
   const [formErrors, setFormErrors] = useState({});
   const [isEditing, setIsEditing] = useState(false);
   const [showForm, setShowForm] = useState(false);
