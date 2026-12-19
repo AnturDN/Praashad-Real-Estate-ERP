@@ -10,7 +10,6 @@ const Layout = () => {
     setIsSidebarExpanded(!isSidebarExpanded);
   };
   return (
-
     <div className="flex h-screen bg-gray-50 overflow-hidden">
       <Sidebar isExpanded={isSidebarExpanded} toggleSidebar={toggleSidebar} />
 
