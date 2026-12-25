@@ -48,7 +48,7 @@ public function store(Request $request)
         'cash_memo_image' => 'nullable|image|mimes:jpeg,png,jpg|max:10240',
         'status' => 'boolean',
         'user_id' => 'required|exists:users,id',
-        'transactions' => 'required|array|min:1', // 👈 multiple payment types
+        'transactions' => 'required|array|min:1',
         'transactions.*.payment_type_id' => 'required|exists:payment_types,id',
         'transactions.*.amount' => 'required|numeric|min:0',
     ]);
