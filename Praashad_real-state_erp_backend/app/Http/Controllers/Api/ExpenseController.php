@@ -39,8 +39,6 @@ class ExpenseController extends Controller
         return response()->json($query->paginate($limit));
     }
 
-    // Create expense
-// Create expense
 public function store(Request $request)
 {
     $validator = Validator::make($request->all(), [
