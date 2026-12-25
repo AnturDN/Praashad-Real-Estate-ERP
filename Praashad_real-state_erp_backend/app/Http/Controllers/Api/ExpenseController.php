@@ -22,7 +22,7 @@ class ExpenseController extends Controller
         return response()->json($query->paginate($limit));
     }
 
-    // Search by note, amount, status
+    
     public function search(Request $request)
     {
         $limit = (int) $request->get('limit', 10);
