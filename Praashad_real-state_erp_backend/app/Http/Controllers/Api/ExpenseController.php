@@ -11,7 +11,7 @@ use CloudinaryLabs\CloudinaryLaravel\Facades\Cloudinary;
 
 class ExpenseController extends Controller
 {
-    // List with pagination
+
     public function index(Request $request)
     {
         $limit = (int) $request->get('limit', 10);
