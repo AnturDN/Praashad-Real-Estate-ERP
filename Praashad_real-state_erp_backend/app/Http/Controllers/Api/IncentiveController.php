@@ -57,7 +57,7 @@ public function store(Request $request)
         'payment_status'=>'required|string',
         'user_id'=>'required|exists:users,id',
         'status'=>'boolean',
-        'payment_type_id'=>'required|exists:payment_types,id' // 👈 Needed for transaction
+        'payment_type_id'=>'required|exists:payment_types,id'
     ]);
 
     if($validator->fails())
