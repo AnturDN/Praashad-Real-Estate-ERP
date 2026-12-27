@@ -9,7 +9,6 @@ use Illuminate\Support\Facades\Validator;
 
 class IncentiveController extends Controller
 {
-    // List incentives with pagination
     public function index(Request $request)
     {
         $limit = (int)$request->get('limit', 10);
