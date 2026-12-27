@@ -46,8 +46,6 @@ public function search(Request $request)
     return response()->json($query->paginate($limit));
 }
 
-
-// Store incentive
 public function store(Request $request)
 {
     $validator = Validator::make($request->all(),[
