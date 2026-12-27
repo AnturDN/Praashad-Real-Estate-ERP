@@ -18,7 +18,6 @@ class IncentiveController extends Controller
         return response()->json($query->paginate($limit));
     }
 
-    // Search incentives
 public function search(Request $request)
 {
     $limit = (int)$request->get('limit', 10);
