@@ -17,9 +17,9 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->string('nid')->nullable();
             $table->unsignedBigInteger('user_id');
-            $table->string('image')->nullable(); // Cloudinary URL
-            $table->string('cloudinary_public_id')->nullable(); // For deletion
-            $table->json('contract_image')->nullable(); // Array of images
+            $table->string('image')->nullable();
+            $table->string('cloudinary_public_id')->nullable();
+            $table->json('contract_image')->nullable();
             $table->boolean('status')->default(true);
             $table->timestamps();
 
