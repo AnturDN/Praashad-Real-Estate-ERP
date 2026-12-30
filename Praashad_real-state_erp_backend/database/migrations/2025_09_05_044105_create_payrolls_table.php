@@ -16,7 +16,7 @@ return new class extends Migration
             $table->decimal('provident_fund', 12, 2)->default(0);
             $table->decimal('others_deduction', 12, 2)->default(0);
             $table->decimal('net_pay', 12, 2)->default(0);
-            $table->date('time'); // Payroll date
+            $table->date('time');
 
             $table->string('image')->nullable(); // Cloudinary URL
             $table->string('cloudinary_public_id')->nullable();
