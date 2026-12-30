@@ -13,7 +13,7 @@ return new class extends Migration
             $table->string('name');
             $table->string('email')->unique();
             $table->unsignedBigInteger('lead_id');
-            $table->string('image')->nullable(); // Cloudinary URL
+            $table->string('image')->nullable();
             $table->string('cloudinary_public_id')->nullable();
             $table->boolean('status')->default(true);
             $table->unsignedBigInteger('user_id');
