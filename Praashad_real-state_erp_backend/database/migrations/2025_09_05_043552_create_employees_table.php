@@ -24,7 +24,6 @@ return new class extends Migration
 
             $table->boolean('status')->default(true);
 
-            // Who added this employee (admin/user)
             $table->unsignedBigInteger('added_by');
 
             $table->timestamps();
