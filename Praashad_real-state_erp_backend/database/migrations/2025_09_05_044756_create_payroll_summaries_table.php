@@ -14,7 +14,7 @@ return new class extends Migration
             $table->text('notes')->nullable();
 
             $table->json('receipt_image')->nullable();
-            $table->json('cloudinary_public_ids')->nullable(); // public ids for deletion
+            $table->json('cloudinary_public_ids')->nullable();
 
             $table->decimal('total_amount', 12, 2)->default(0);
             $table->decimal('paid_amount', 12, 2)->default(0);
