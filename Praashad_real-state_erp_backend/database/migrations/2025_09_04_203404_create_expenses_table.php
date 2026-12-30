@@ -13,7 +13,7 @@ return new class extends Migration
             $table->unsignedBigInteger('expense_category_id');
             $table->string('note')->nullable();
             $table->decimal('amount', 15, 2);
-            $table->string('cash_memo_image')->nullable(); // Cloudinary URL
+            $table->string('cash_memo_image')->nullable();
             $table->string('cloudinary_public_id')->nullable(); // For deletion
             $table->boolean('status')->default(true);
             $table->unsignedBigInteger('user_id');
