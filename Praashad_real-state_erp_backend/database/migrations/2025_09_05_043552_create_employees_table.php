@@ -28,7 +28,6 @@ return new class extends Migration
 
             $table->timestamps();
 
-            // Foreign keys
             $table->foreign('user_id')->references('id')->on('users')->onDelete('cascade');
             $table->foreign('added_by')->references('id')->on('users')->onDelete('cascade');
         });
