@@ -13,7 +13,7 @@ return new class extends Migration
             $table->date('time'); // DD/MM/YY
             $table->text('notes')->nullable();
 
-            $table->json('receipt_image')->nullable(); // Cloudinary URLs (array)
+            $table->json('receipt_image')->nullable();
             $table->json('cloudinary_public_ids')->nullable(); // public ids for deletion
 
             $table->decimal('total_amount', 12, 2)->default(0);
