@@ -14,7 +14,7 @@ return new class extends Migration
             $table->string('note')->nullable();
             $table->decimal('amount', 15, 2);
             $table->string('cash_memo_image')->nullable();
-            $table->string('cloudinary_public_id')->nullable(); // For deletion
+            $table->string('cloudinary_public_id')->nullable();
             $table->boolean('status')->default(true);
             $table->unsignedBigInteger('user_id');
             $table->timestamps();
