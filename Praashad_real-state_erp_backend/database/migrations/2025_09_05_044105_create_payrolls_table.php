@@ -18,7 +18,7 @@ return new class extends Migration
             $table->decimal('net_pay', 12, 2)->default(0);
             $table->date('time');
 
-            $table->string('image')->nullable(); // Cloudinary URL
+            $table->string('image')->nullable(); 
             $table->string('cloudinary_public_id')->nullable();
             $table->boolean('status')->default(true);
 
