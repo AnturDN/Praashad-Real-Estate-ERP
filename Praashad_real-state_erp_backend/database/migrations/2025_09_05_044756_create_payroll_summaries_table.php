@@ -10,7 +10,7 @@ return new class extends Migration
     {
         Schema::create('payroll_summaries', function (Blueprint $table) {
             $table->id();
-            $table->date('time'); // DD/MM/YY
+            $table->date('time');
             $table->text('notes')->nullable();
 
             $table->json('receipt_image')->nullable();
