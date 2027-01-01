@@ -18,7 +18,7 @@ return new class extends Migration
             $table->json('receipt_image')->nullable();
             $table->string('status')->default('pending'); // 'pending', 'paid', 'overdue'
             $table->unsignedBigInteger('user_id');
-            $table->text('notes')->nullable(); // ✅ Added notes
+            $table->text('notes')->nullable();
             $table->timestamps();
 
             // 🔗 Foreign keys
