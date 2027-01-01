@@ -13,7 +13,7 @@ return new class extends Migration
             $table->unsignedBigInteger('project_id');
             $table->text('notes')->nullable();
             $table->decimal('amount', 15, 2);
-            $table->json('receipt_image')->nullable(); // array of images
+            $table->json('receipt_image')->nullable(); 
             $table->boolean('status')->default(true);
             $table->unsignedBigInteger('user_id');
             $table->timestamps();
