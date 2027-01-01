@@ -15,7 +15,7 @@ return new class extends Migration
             $table->decimal('paid_amount', 15, 2)->default(0);
             $table->decimal('due_amount', 15, 2)->default(0);
             $table->date('due_date');
-            $table->json('receipt_image')->nullable(); // store multiple images as JSON
+            $table->json('receipt_image')->nullable();
             $table->string('status')->default('pending'); // 'pending', 'paid', 'overdue'
             $table->unsignedBigInteger('user_id');
             $table->text('notes')->nullable(); // ✅ Added notes
