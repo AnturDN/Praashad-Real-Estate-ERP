@@ -20,7 +20,6 @@ return new class extends Migration
             $table->boolean('status')->default(true);
             $table->timestamps();
 
-            // 🔗 Foreign keys
             $table->foreign('project_id')->references('id')->on('projects')->onDelete('cascade');
             $table->foreign('unit_id')->references('id')->on('units')->onDelete('cascade');
             $table->foreign('employee_id')->references('id')->on('employees')->onDelete('cascade');
