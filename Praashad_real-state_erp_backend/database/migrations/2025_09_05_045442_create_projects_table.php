@@ -21,7 +21,7 @@ return new class extends Migration
             $table->text('note')->nullable();
 
             $table->json('contract_documents')->nullable();       // Cloudinary URLs
-            $table->json('cloudinary_public_ids')->nullable();    // Cloudinary IDs for deletion
+            $table->json('cloudinary_public_ids')->nullable();
 
             $table->boolean('is_completed')->default(false);
 
