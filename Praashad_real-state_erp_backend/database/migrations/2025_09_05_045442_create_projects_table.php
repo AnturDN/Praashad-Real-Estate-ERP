@@ -25,7 +25,7 @@ return new class extends Migration
 
             $table->boolean('is_completed')->default(false);
 
-            $table->string('image')->nullable();                  // Cloudinary URL
+            $table->string('image')->nullable();         
             $table->string('cloudinary_image_id')->nullable();   
 
             $table->boolean('status')->default(true);
