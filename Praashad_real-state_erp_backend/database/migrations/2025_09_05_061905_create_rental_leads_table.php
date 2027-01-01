@@ -20,7 +20,7 @@ return new class extends Migration
             $table->text('background_history')->nullable();
             $table->string('image')->nullable();
             $table->string('cloudinary_image_id')->nullable();
-            $table->json('documents')->nullable(); // multiple images
+            $table->json('documents')->nullable();
             $table->json('documents_public_ids')->nullable();
             $table->boolean('status')->default(true);
             $table->unsignedBigInteger('user_id');
