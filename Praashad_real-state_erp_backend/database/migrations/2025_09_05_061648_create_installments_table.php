@@ -21,7 +21,6 @@ return new class extends Migration
             $table->text('notes')->nullable();
             $table->timestamps();
 
-            // 🔗 Foreign keys
             $table->foreign('sale_id')->references('id')->on('sales')->onDelete('cascade');
             $table->foreign('user_id')->references('id')->on('users')->onDelete('cascade');
         });
