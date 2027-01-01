@@ -15,7 +15,7 @@ return new class extends Migration
             $table->unsignedBigInteger('employee_id');
             $table->decimal('percentage',5,2)->nullable();
             $table->decimal('amount',15,2);
-            $table->string('payment_status')->default('pending'); // pending, paid, etc.
+            $table->string('payment_status')->default('pending');
             $table->unsignedBigInteger('user_id');
             $table->boolean('status')->default(true);
             $table->timestamps();
